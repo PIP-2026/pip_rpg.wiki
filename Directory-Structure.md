@@ -1,0 +1,14 @@
+`Unity Root` 
+- `/Assets`
+  - `/Code`
+    - [[structure tbd]]
+  - `/Media`
+    - `/Audio`
+    - `/Img`
+  - `/Prefabs`
+    - `/Entities`
+      - [[folders=categories]]
+    - `/UI`
+  - `/Scenes`
+  - `/ScriptableObjects`
+    - [[folders=categories]]
