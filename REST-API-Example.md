@@ -220,7 +220,6 @@ body
     { "location": "api/path", "count": "int" },
     { "location": "api/path", "count": "int" }
   ],
-  },
   "context": {
     "keys": {
       "id": { "of": "/statistics/session", "for": [ "/statistics/input", "/statistics/interaction/npc", "/statistics/time" ] }
