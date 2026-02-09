@@ -216,12 +216,10 @@ body
   "custody_chain" : [
     "string"
   ],
-  "deletions": {
-    "/statistics/session": "int",
-    "/statistics/input": "int",
-    "/statistics/interaction/npc": "int",
-    "/statistics/time": "int",
-    "_comment": "location and number of deletions"
+  "deletions": [
+    { "location": "api/path", "count": "int" },
+    { "location": "api/path", "count": "int" }
+  ],
   },
   "context": {
     "keys": {
